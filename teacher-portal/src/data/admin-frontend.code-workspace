@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "../../../admin-frontend"
+		},
+		{
+			"path": "../../../backend"
+		},
+		{
+			"path": "../../../parent-portal."
+		},
+		{
+			"path": "../../../student-portal"
+		},
+		{
+			"path": "../.."
+		}
+	]
+}

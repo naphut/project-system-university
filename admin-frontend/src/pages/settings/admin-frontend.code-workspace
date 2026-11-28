@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../.."
+		},
+		{
+			"path": "../../../../student-portal"
+		},
+		{
+			"path": "../../../../teacher-portal"
+		}
+	]
+}

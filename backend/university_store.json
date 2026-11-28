@@ -1,0 +1,80 @@
+{
+  "profile": {
+    "name": "yonsei.sona",
+    "code": "BIU",
+    "motto": "Quality, Efficiency, Excellence, Morality, Virtue",
+    "establishedYear": 2012,
+    "address": "No. 21, Street 360, Sangkat Boeung Keng Kang 3, Khan Boeung Keng Kang, Phnom Penh, Cambodia",
+    "email": "info@beltei.edu.kh",
+    "phone": "+855 23 999 992",
+    "website": "https://www.beltei.edu.kh",
+    "accreditation": "Accreditation Committee of Cambodia (ACC) & MoEYS",
+    "chancellor": "H.E. Dr. Ly Chheng",
+    "viceChancellor": "Dr. Ly Navuth",
+    "totalArea": "28,500 sqm (2 Urban Campuses)",
+    "term": "Semester 2 (2025-2026)",
+    "logo": "https://sona-static.azureedge.net/customer/yonsei_1730-logo.png",
+    "type": "Private International University",
+    "campusCount": 2
+  },
+  "campuses": [
+    {
+      "id": "CMP-01",
+      "code": "BIU-TS",
+      "name": "Campus 1 (Tuol Sleng Main Campus)",
+      "location": "No. 21, Street 360, BKK3, Phnom Penh",
+      "type": "Main Campus",
+      "buildings": 3,
+      "studentCount": 12,
+      "status": "Active"
+    },
+    {
+      "id": "CMP-02",
+      "code": "BIU-CC",
+      "name": "Campus 2 (Chaom Chau Bridge Campus)",
+      "location": "National Road No. 3, Chaom Chau, Phnom Penh",
+      "type": "Branch Campus",
+      "buildings": 1,
+      "studentCount": 4,
+      "status": "Active"
+    }
+  ],
+  "buildings": [
+    {
+      "id": "BLD-01",
+      "code": "TS-MAIN",
+      "name": "Tuol Sleng Academic Tower",
+      "campusId": "CMP-01",
+      "floors": 9,
+      "totalRooms": 36,
+      "status": "Active"
+    },
+    {
+      "id": "BLD-02",
+      "code": "TS-IT",
+      "name": "Information Technology & Innovation Wing",
+      "campusId": "CMP-01",
+      "floors": 6,
+      "totalRooms": 24,
+      "status": "Active"
+    },
+    {
+      "id": "BLD-03",
+      "code": "CC-BUS",
+      "name": "Chaom Chau Business & Law Hall",
+      "campusId": "CMP-02",
+      "floors": 7,
+      "totalRooms": 28,
+      "status": "Active"
+    },
+    {
+      "id": "BLD-04",
+      "code": "TS-LIB",
+      "name": "Central Library & Digital Resource Center",
+      "campusId": "CMP-01",
+      "floors": 4,
+      "totalRooms": 12,
+      "status": "Active"
+    }
+  ]
+}

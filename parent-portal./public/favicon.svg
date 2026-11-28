@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="purpleGrad" x1="15%" y1="5%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#a37cfc"/>
+      <stop offset="45%" stop-color="#895ef6"/>
+      <stop offset="100%" stop-color="#6841dd"/>
+    </linearGradient>
+    <filter id="dropShadow" x="-10%" y="-10%" width="125%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#22134e" flood-opacity="0.35"/>
+    </filter>
+    <linearGradient id="highlight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Dark Shadow Ring -->
+  <circle cx="256" cy="260" r="232" fill="#2b1b5a" opacity="0.4" />
+  <!-- Main Badge -->
+  <circle cx="256" cy="250" r="228" fill="url(#purpleGrad)" filter="url(#dropShadow)" stroke="#452ba8" stroke-width="4" />
+  <!-- Top Specular Highlight Arc -->
+  <ellipse cx="256" cy="115" rx="165" ry="65" fill="url(#highlight)" />
+  
+  <!-- Graduation Cap (Mortarboard) -->
+  <g transform="translate(256, 252) scale(1.12) translate(-256, -250)">
+    <!-- Skullcap Base -->
+    <path d="M 172 250 L 172 292 C 172 342, 340 342, 340 292 L 340 250 Z" fill="#ffffff" />
+    <!-- Diamond Top with bevels -->
+    <path d="M 256 155 L 392 212 L 256 266 L 120 212 Z" fill="#ffffff" />
+    <path d="M 120 212 L 256 266 L 256 274 L 120 220 Z" fill="#dfd8fc" />
+    <path d="M 392 212 L 256 266 L 256 274 L 392 220 Z" fill="#cdc2f7" />
+    <!-- Button on Top -->
+    <ellipse cx="256" cy="211" rx="9" ry="6" fill="#dfd8fc" />
+    <!-- Tassel String -->
+    <path d="M 256 212 Q 185 218, 154 252 Q 148 285, 150 316" fill="none" stroke="#ffffff" stroke-width="6.5" stroke-linecap="round" />
+    <!-- Tassel Pendant -->
+    <path d="M 146 312 L 154 312 L 158 342 L 142 342 Z" fill="#ffffff" />
+    <circle cx="150" cy="312" r="5.5" fill="#ffffff" />
+  </g>
+</svg>
